@@ -1,0 +1,76 @@
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 600
+Time: 0.188 seconds
+Result matrix: 
+180300 180300 180300 180300 180300 180300 180300 180300 180300 180300 
+L1 DCM: 244645725 
+L2 DCM: 38614894 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1     
+Dimensions: lins=cols ? 1000
+Time: 1.017 seconds
+Result matrix: 
+500500 500500 500500 500500 500500 500500 500500 500500 500500 500500 
+L1 DCM: 1227992314 
+L2 DCM: 236124301 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 1400
+Time: 3.052 seconds
+Result matrix: 
+980700 980700 980700 980700 980700 980700 980700 980700 980700 980700 
+L1 DCM: 3504500954 
+L2 DCM: 1119984295 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 1800
+Time: 17.450 seconds
+Result matrix: 
+1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 
+L1 DCM: 9089515571 
+L2 DCM: 5148678983 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 2200
+Time: 37.771 seconds
+Result matrix: 
+2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 
+L1 DCM: 17627363750 
+L2 DCM: 17946053189 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 2600
+Time: 67.986 seconds
+Result matrix: 
+3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 
+L1 DCM: 30878832208 
+L2 DCM: 50135667250 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+Selection?: 1
+Dimensions: lins=cols ? 3000
+Time: 115.558 seconds
+Result matrix: 
+4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 
+L1 DCM: 50291205186 
+L2 DCM: 94469307651 

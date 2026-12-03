@@ -1,0 +1,619 @@
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 600
+Number of Threads? 2
+Time: 0.052 seconds
+Result matrix: 
+180300 180300 180300 180300 180300 180300 180300 180300 180300 180300 
+L1 DCM: 13556370 
+L2 DCM: 29227414 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4 
+Dimensions: lins=cols ? 1000
+Number of Threads? 2
+Time: 0.240 seconds
+Result matrix: 
+500500 500500 500500 500500 500500 500500 500500 500500 500500 500500 
+L1 DCM: 62859957 
+L2 DCM: 134737021 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1400
+Number of Threads? 2
+Time: 0.802 seconds
+Result matrix: 
+980700 980700 980700 980700 980700 980700 980700 980700 980700 980700 
+L1 DCM: 174853625 
+L2 DCM: 350671548 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1800
+Number of Threads? 2
+Time: 1.818 seconds
+Result matrix: 
+1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 
+L1 DCM: 374797849 
+L2 DCM: 764739419 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2200
+Number of Threads? 2
+Time: 3.404 seconds
+Result matrix: 
+2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 
+L1 DCM: 1035122592 
+L2 DCM: 1362987226 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2600
+Number of Threads? 2
+Time: 5.797 seconds
+Result matrix: 
+3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 
+L1 DCM: 2198786862 
+L2 DCM: 2242872449 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 3000
+Number of Threads? 2
+Time: 8.703 seconds
+Result matrix: 
+4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 
+L1 DCM: 3380062458 
+L2 DCM: 3461300711 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 4096
+Number of Threads? 2
+Time: 23.146 seconds
+Result matrix: 
+8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 
+L1 DCM: 8818060284 
+L2 DCM: 8813046994 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 6144
+Number of Threads? 2
+Time: 83.486 seconds
+Result matrix: 
+1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 
+L1 DCM: 29720230992 
+L2 DCM: 28691560962 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 8192
+Number of Threads? 2
+Time: 206.699 seconds
+Result matrix: 
+3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 
+L1 DCM: 70403882419 
+L2 DCM: 67740213726 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 10240
+Number of Threads? 2
+Time: 428.378 seconds
+Result matrix: 
+5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 
+L1 DCM: 137268879669 
+L2 DCM: 133039252559 
+
+
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 10240
+Number of Threads? 4
+Time: 209.037 seconds
+Result matrix: 
+5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 
+L1 DCM: 68799451901 
+L2 DCM: 68715869739 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 8192
+Number of Threads? 4
+Time: 103.191 seconds
+Result matrix: 
+3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 
+L1 DCM: 35273546112 
+L2 DCM: 35492776758 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 6144
+Number of Threads? 4
+Time: 41.319 seconds
+Result matrix: 
+1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 
+L1 DCM: 14887839721 
+L2 DCM: 14976037781 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 4096
+Number of Threads? 4
+Time: 12.355 seconds
+Result matrix: 
+8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 
+L1 DCM: 4408748220 
+L2 DCM: 4407206199 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 3000
+Number of Threads? 4
+Time: 4.391 seconds
+Result matrix: 
+4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 
+L1 DCM: 1690058776 
+L2 DCM: 1732478654 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2600
+Number of Threads? 4
+Time: 2.867 seconds
+Result matrix: 
+3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 
+L1 DCM: 1099420844 
+L2 DCM: 1127753231 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2200
+Number of Threads? 4
+Time: 1.771 seconds
+Result matrix: 
+2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 
+L1 DCM: 517662250 
+L2 DCM: 660207732 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1800
+Number of Threads? 4
+Time: 0.924 seconds
+Result matrix: 
+1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 
+L1 DCM: 186971688 
+L2 DCM: 372931182 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1400
+Number of Threads? 4
+Time: 0.390 seconds
+Result matrix: 
+980700 980700 980700 980700 980700 980700 980700 980700 980700 980700 
+L1 DCM: 87018378 
+L2 DCM: 182028182 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1000
+Number of Threads? 4
+Time: 0.127 seconds
+Result matrix: 
+500500 500500 500500 500500 500500 500500 500500 500500 500500 500500 
+L1 DCM: 31753577 
+L2 DCM: 67822918 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 600
+Number of Threads? 4
+Time: 0.030 seconds
+Result matrix: 
+180300 180300 180300 180300 180300 180300 180300 180300 180300 180300 
+L1 DCM: 6882008 
+L2 DCM: 14647802 
+
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 10240
+Number of Threads? 8
+Time: 131.885 seconds
+Result matrix: 
+5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 
+L1 DCM: 34377846248 
+L2 DCM: 34418855583 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 8192
+Number of Threads? 8
+Time: 65.624 seconds
+Result matrix: 
+3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 
+L1 DCM: 17610811037 
+L2 DCM: 17395825663 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 6144
+Number of Threads? 8
+Time: 26.194 seconds
+Result matrix: 
+1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 
+L1 DCM: 7438605464 
+L2 DCM: 7426349661 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 4096
+Number of Threads? 8
+Time: 8.080 seconds
+Result matrix: 
+8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 
+L1 DCM: 2202872364 
+L2 DCM: 2173001440 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 3000
+Number of Threads? 8
+Time: 2.693 seconds
+Result matrix: 
+4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 
+L1 DCM: 845017346 
+L2 DCM: 873270276 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2600
+Number of Threads? 8
+Time: 1.825 seconds
+Result matrix: 
+3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 
+L1 DCM: 549672645 
+L2 DCM: 567994408 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2200
+Number of Threads? 8
+Time: 1.064 seconds
+Result matrix: 
+2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 
+L1 DCM: 259751164 
+L2 DCM: 350088145 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1800
+Number of Threads? 8
+Time: 0.567 seconds
+Result matrix: 
+1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 
+L1 DCM: 95219318 
+L2 DCM: 191835584 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1400
+Number of Threads? 8
+Time: 0.234 seconds
+Result matrix: 
+980700 980700 980700 980700 980700 980700 980700 980700 980700 980700 
+L1 DCM: 43471522 
+L2 DCM: 91521929 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1000
+Number of Threads? 8
+Time: 0.078 seconds
+Result matrix: 
+500500 500500 500500 500500 500500 500500 500500 500500 500500 500500 
+L1 DCM: 15975189 
+L2 DCM: 34218453 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 600
+Number of Threads? 8
+Time: 0.018 seconds
+Result matrix: 
+180300 180300 180300 180300 180300 180300 180300 180300 180300 180300 
+L1 DCM: 3482070 
+L2 DCM: 7591744 
+
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 10240
+Number of Threads? 16
+Time: 121.295 seconds
+Result matrix: 
+5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 5.24339e+07 
+L1 DCM: 14612328852 
+L2 DCM: 19067758463 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 8192
+Number of Threads? 16
+Time: 58.196 seconds
+Result matrix: 
+3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 3.35585e+07 
+L1 DCM: 7366891822 
+L2 DCM: 6817554953 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 6144
+Number of Threads? 16
+Time: 20.274 seconds
+Result matrix: 
+1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 1.88774e+07 
+L1 DCM: 2933277912 
+L2 DCM: 2313203274 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 4096
+Number of Threads? 16
+Time: 5.691 seconds
+Result matrix: 
+8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 8.39066e+06 
+L1 DCM: 830545527 
+L2 DCM: 602316598 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 3000
+Number of Threads? 16
+Time: 2.242 seconds
+Result matrix: 
+4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 4.5015e+06 
+L1 DCM: 326764435 
+L2 DCM: 253321883 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2600
+Number of Threads? 16
+Time: 1.438 seconds
+Result matrix: 
+3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 3.3813e+06 
+L1 DCM: 214437916 
+L2 DCM: 168777842 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 2200
+Number of Threads? 16
+Time: 0.840 seconds
+Result matrix: 
+2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 2.4211e+06 
+L1 DCM: 127376103 
+L2 DCM: 96418736 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1800
+Number of Threads? 16
+Time: 0.460 seconds
+Result matrix: 
+1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 1.6209e+06 
+L1 DCM: 69899428 
+L2 DCM: 54314694 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1400
+Number of Threads? 16
+Time: 0.213 seconds
+Result matrix: 
+980700 980700 980700 980700 980700 980700 980700 980700 980700 980700 
+L1 DCM: 21870613 
+L2 DCM: 25242070 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 1000
+Number of Threads? 16
+Time: 0.075 seconds
+Result matrix: 
+500500 500500 500500 500500 500500 500500 500500 500500 500500 500500 
+L1 DCM: 4534716 
+L2 DCM: 9541331 
+
+1. Multiplication
+2. Line Multiplication
+3. Block Multiplication
+4. Parallel Line Multiplication (Listing 1)
+5. Parallel Line Multiplication (Listing 2)
+Selection?: 4
+Dimensions: lins=cols ? 600
+Number of Threads? 16
+Time: 0.018 seconds
+Result matrix: 
+180300 180300 180300 180300 180300 180300 180300 180300 180300 180300 
+L1 DCM: 1005464 
+L2 DCM: 2222339 
